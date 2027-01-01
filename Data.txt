@@ -1,0 +1,41 @@
+Image Processing Menu
+Load image  1
+Save  2
+Save as  3
+View image  4
+Point operations -1
+	Point operations -1
+	Negative 10
+	Change brightness 11
+	Stretch contrast 12
+	Threshold 13
+	Intensity clip 14
+Geometry -1
+	Geometry -1
+	Rotate (clip) 20
+	Rotate (full) 21
+	Flip left-right 22
+	Flip top-bottom 23
+	Crop 24
+	Scale 25
+	Resize 26
+Filters -1
+	Filters -1
+	Median filter 30
+	Max filter 31
+	Min filter 32
+	Blur 33
+	Sharpen 34
+	Edge detection 35
+Two images -1
+	Two images -1
+	Join side by side 40
+	Join top to bottom 41
+	Blend 42
+	Cross fade 43
+	Subtract 44
+Recognition -1
+	Recognition -1
+	Similarity 50
+	Classify face 51
+Exit 99
